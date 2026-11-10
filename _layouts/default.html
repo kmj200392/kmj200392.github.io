@@ -9,11 +9,14 @@
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/brand/circle_blue.svg?v=mj-20261029' | relative_url }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/brand/icon-32.png?v=mj-20261029' | relative_url }}">
     <link rel="apple-touch-icon" href="{{ '/assets/images/brand/apple-touch-icon.png?v=mj-20261029' | relative_url }}">
-    {% if site.author.avatar %}
-    <meta property="og:image" content="{{ site.author.avatar | absolute_url }}">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:image" content="{{ site.author.avatar | absolute_url }}">
-    {% endif %}
+    <meta property="og:image" content="{{ '/assets/images/brand/social-preview-mj.png' | absolute_url }}">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Minjae Kim MJ logo">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="{{ '/assets/images/brand/social-preview-mj.png' | absolute_url }}">
+    <meta name="twitter:image:alt" content="Minjae Kim MJ logo">
     <link rel="stylesheet" href="{{ '/assets/css/main-v2.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   </head>
   <body>
