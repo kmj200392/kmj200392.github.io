@@ -1,0 +1,13 @@
+{% assign files = include.images | split: ',' %}
+{% assign descriptions = include.alt | split: '|' %}
+<figure class="case-shot{% if files.size > 1 %} case-phones{% endif %}">
+  <div>
+    {% for file in files %}
+    {% assign image_url = '/assets/images/projects/' | append: file | append: '.webp' | relative_url %}
+    <a href="{{ image_url }}" aria-label="Enlarge {{ descriptions[forloop.index0] | escape }}">
+      <img src="{{ image_url }}" alt="{{ descriptions[forloop.index0] | escape }}">
+    </a>
+    {% endfor %}
+  </div>
+  <figcaption>{{ include.caption | escape }}</figcaption>
+</figure>

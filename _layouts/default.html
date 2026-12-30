@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% if page.title and page.title != "" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ site.description }}">
+    <meta name="description" content="{{ page.description | default: page.summary | default: site.description | escape }}">
     <meta name="theme-color" content="#ffffff">
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/brand/circle_blue.svg?v=mj-20261029' | relative_url }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/brand/icon-32.png?v=mj-20261029' | relative_url }}">
@@ -18,6 +18,10 @@
     <meta name="twitter:image" content="{{ '/assets/images/brand/social-preview-mj.png' | absolute_url }}">
     <meta name="twitter:image:alt" content="Minjae Kim MJ logo">
     <link rel="stylesheet" href="{{ '/assets/css/main-v2.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {% if page.url contains '/projects/' %}
+    <link rel="stylesheet" href="{{ '/assets/css/projects.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <script src="{{ '/assets/js/projects.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+    {% endif %}
   </head>
   <body>
     {% include header.html %}

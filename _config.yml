@@ -23,6 +23,12 @@ exclude:
 defaults:
   - scope:
       path: ""
+      type: projects
+    values:
+      layout: project
+      author_profile: true
+  - scope:
+      path: ""
       type: pages
     values:
       layout: default
@@ -37,3 +43,8 @@ author:
   googlescholar: "https://scholar.google.com/citations?user=acKBQrMAAAAJ"
   linkedin: "https://www.linkedin.com/in/kmj200392"
   cv: "/pdfs/CV.pdf"
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
